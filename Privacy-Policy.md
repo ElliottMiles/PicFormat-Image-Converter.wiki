@@ -41,11 +41,15 @@ Image Converter does not integrate any third-party analytics, advertising, or tr
 
 Image Converter is not directed at children and does not knowingly collect information from anyone, of any age — the app has no mechanism to collect information from any user at all.
 
-## 8. Changes to this policy
+## 8. Sharing
+
+The Share button uses Apple's standard system share sheet — the app adds no custom sharing logic of its own. Once you pick a destination (Messages, AirDrop, Mail, another app, etc.), the transfer is handled entirely by iOS and whichever destination you chose.
+
+## 9. Changes to this policy
 
 If this policy ever changes — for instance, if a future version of the app adds a feature that involves data leaving your device — the "Effective" date above will be updated and the change will be described here before it applies.
 
-## 9. Contact
+## 10. Contact
 
 Questions about this policy or the app can be sent to:
 
