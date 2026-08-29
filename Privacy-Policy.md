@@ -1,8 +1,8 @@
 # Image Converter — Privacy Policy
 
-**Effective:** August 28, 2026
-**Applies to:** all versions of the app
-**Platform:** iOS
+- **Effective:** August 28, 2026
+- **Applies to:** all versions of the app
+- **Platform:** iOS
 
 ## At a glance
 
