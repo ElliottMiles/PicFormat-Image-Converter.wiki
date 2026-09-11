@@ -1,6 +1,6 @@
-# Image Converter — Support
+# PicFormat Image Converter — Support
 
-Image Converter is a free, on-device iOS app for converting images between
+PicFormat Image Converter is a free, on-device iOS app for converting images between
 formats (JPEG, PNG, HEIC, TIFF, GIF, BMP, PDF, and more, depending on what
 your device supports). No account, no ads, no data collection — see the
 [Privacy Policy](https://github.com/ElliottMiles/Image_Converter/wiki/Privacy-Policy)
