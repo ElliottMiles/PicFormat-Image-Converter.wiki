@@ -17,5 +17,9 @@ When reporting a bug, it helps to include:
 - The image format you were converting from and to
 - What you expected to happen, and what happened instead
 
+Or reach me directly through email:
+
+[elliott.miles@tcu.edu](mailto:elliott.miles@tcu.edu)
+
 This app is developed and maintained by one person so responses may take a
 few days.
