@@ -27,11 +27,11 @@ about it needs to leave your phone, so it never does.
 Every conversion happens entirely on your device. There's no server behind
 this app, no account to create, and nothing about your photos is ever
 collected or transmitted anywhere — see the
-[Privacy Policy](https://github.com/ElliottMiles/Image_Converter/wiki/Privacy-Policy)
+[Privacy Policy](https://github.com/ElliottMiles/PicFormat-Image-Converter/wiki/Privacy-Policy)
 for the full details.
 
 ## Get help
 
 Running into something unexpected, or have an idea for the app? Head over
-to the [Support](https://github.com/ElliottMiles/Image_Converter/wiki/Support)
+to the [Support](https://github.com/ElliottMiles/PicFormat-Image-Converter/wiki/Support)
 page for how to reach the developer.
