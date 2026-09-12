@@ -3,14 +3,14 @@
 PicFormat Image Converter is a free, on-device iOS app for converting images between
 formats (JPEG, PNG, HEIC, TIFF, GIF, BMP, PDF, and more, depending on what
 your device supports). No account, no ads, no data collection — see the
-[Privacy Policy](https://github.com/ElliottMiles/Image_Converter/wiki/Privacy-Policy)
+[Privacy Policy](https://github.com/ElliottMiles/PicFormat-Image-Converter/wiki/Privacy-Policy)
 for details.
 
 ## Report a bug or request a feature
 
 The best way to reach the developer is through GitHub Issues:
 
-**[https://github.com/ElliottMiles/Image_Converter/issues](https://github.com/ElliottMiles/Image_Converter/issues)**
+**[https://github.com/ElliottMiles/PicFormat-Image-Converter/issues](https://github.com/ElliottMiles/PicFormat-Image-Converter/issues)**
 
 When reporting a bug, it helps to include:
 - Your iPhone or iPad model and iOS version
